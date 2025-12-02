@@ -1,6 +1,6 @@
-## COMP_6710 Final Individual Project:    
+# COMP_6710 Final Individual Project:    
 
-# Understanding Community Sentiment: A Hybrid Approach Combining Topic Modeling and Multi-BERT Ensemble Fine-Tuning    
+## Understanding Community Sentiment: A Hybrid Approach Combining Topic Modeling and Multi-BERT Ensemble Fine-Tuning    
 
 Here opt_ml.py is one code implementation of the paper. You can directly run it by:   
 
